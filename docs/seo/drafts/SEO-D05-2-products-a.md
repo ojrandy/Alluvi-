@@ -1,9 +1,11 @@
 # SEO-D05-2 · Product copy batch A: Retatrutide 40mg, Retatrutide 20mg, Tirzepatide 40mg
 
-> Status: **APPROVED** by owner 2026-11-28 (incl. showing verified content, 3 reports for Reta 20mg, long copy below the fold). Ships in SEO-D08-1 with the D04-1 metadata.
+> Status: **CHANGES**: re-approval needed. Approved 2026-11-28, then **corrected the same day** after Claude read the certificate images: the purity and content figures were the best single sample and a calculated mg value, now shown as the full Janoshik range across all samples. Ships in SEO-D08-1.
 > Titles, metas and H1s come from the approved [SEO-D04-1 matrix](SEO-D04-1-metadata-matrix.md) and are repeated here unchanged.
 > Also closes D01 audit item **#17**: the pen is described as the sealed **storage and supply format**, never as something to use.
 > Checks (script): see "Self-check" at the end.
+>
+> ⚠️ **Blocked by C-IMG (2026-11-28):** the product photos (box, pen, opened box) show "Solution for injection", "For subcutaneous injection only", "4 doses of 10 mg", a dosage-guide booklet and needles. This copy must not ship next to those images. See TRACKER §9.
 
 ## Where this renders (implementation notes for D08-1)
 
@@ -22,7 +24,7 @@
 ```yaml
 ---
 task: SEO-D05-2
-status: APPROVED
+status: CHANGES
 url: /product/retatrutide-40mg
 primary_keyword: retatrutide 40mg
 secondary_keywords: [retatrutide research peptide 40mg, retatrutide 40mg pen, retatrutide research pen]
@@ -33,13 +35,13 @@ h1: "Retatrutide 40mg pre-filled research pen"
 word_count: see self-check
 internal_links_out: [/product/retatrutide-20mg, /research/retatrutide, /research/how-to-read-a-janoshik-coa, /policies/shipping-policy, /spot-a-fake, /contact]
 sources: [content/products.json#retatrutide-40mg, src/lib/certificates.ts#retatrutide-40mg, content/pages/shipping-policy.md, content/pages/refund-policy.md, content/pages/press-release.md §8, "[1] Coskun T, et al. Cell Metab. 2022;34(9):1234-1247. doi:10.1016/j.cmet.2022.07.013"]
-notes_for_owner: "Verified content on the certificate is 43.21 mg against a 40mg label. That is stated as measured, not as a bonus. Confirm you are happy to show it."
+notes_for_owner: "CORRECTED 2026-11-28 after reading the certificate image: Janoshik tested 3 samples (purity 99.833 / 99.766 / 99.023 %; 16.62 / 16.46 / 16.62 mg/ml). The copy now shows the full range. The mg content is our calculation (concentration × 2.6 ml), labelled as such."
 ---
 ```
 
 ### Short description (above the fold)
 
-Retatrutide 40mg supplied in a sealed, pre-filled research pen for laboratory R&D. This batch (RT9264BUG) was tested by Janoshik Analytical at 99.83% purity, and the certificate is linked on this page. Cold-chain packed and sent tracked within the UK. For laboratory research use only. Not for human consumption.
+Retatrutide 40mg supplied in a sealed, pre-filled research pen for laboratory R&D. Janoshik Analytical tested three samples from batch RT9264BUG at 99.02–99.83% purity, and the certificate is linked on this page. Cold-chain packed and sent tracked within the UK. For laboratory research use only. Not for human consumption.
 
 ### Long description
 
@@ -55,17 +57,17 @@ Each unit ships with a research information sheet and is supplied strictly for i
 |---|---|
 | Compound | Retatrutide |
 | Labelled amount | 40mg |
-| Verified content (Janoshik) | 43.21 mg |
-| Concentration | 16.62 mg/ml |
+| Concentration (Janoshik, 3 samples) | 16.46–16.62 mg/ml |
 | Fill volume | 2.6 ml |
-| Purity (Janoshik) | 99.83% |
+| Calculated content (concentration × fill) | ≈ 43 mg |
+| Purity (Janoshik, 3 samples) | 99.02–99.83% |
 | Batch | RT9264BUG |
-| Date tested | 05 Oct 2026 |
+| Date analysed | 05 Oct 2026 |
 | Format | Pre-filled, sealed research pen |
 
 ## Quality and testing
 
-The batch was sent to Janoshik Analytical, an independent testing laboratory. Report #239742 records 99.83% purity and 43.21 mg of Retatrutide measured in the pen. Janoshik also ran heavy metal screening, LCMS screening and a sterility test on this kit; each report is listed under Lab analysis on this page.
+The batch was sent to Janoshik Analytical, an independent testing laboratory. Report #239742 covers three samples from this batch, with purity between 99.02% and 99.83% and a Retatrutide concentration of 16.46–16.62 mg/ml. Janoshik also ran heavy metal screening, LCMS screening and a sterility test on this kit; each report is listed under Lab analysis on this page.
 
 To check a report yourself, compare the batch number on your pen with the one on the certificate. Our guide [how to read a Janoshik certificate](/research/how-to-read-a-janoshik-coa) explains each field. To check that a product is genuine, see [Spot a fake](/spot-a-fake).
 
@@ -100,7 +102,7 @@ Store the sealed pen refrigerated at 2–8 °C, in its original packaging. That 
 Match the batch number on your pen (RT9264BUG) to the Janoshik certificate linked on this page, report #239742. Each pack also carries a UV authenticity mark. If you bought from anyone other than Alluvi, send us photos through [Spot a fake](/spot-a-fake).
 
 **What purity documentation is available?**
-Janoshik's purity test records 99.83% for this batch (tested 05 Oct 2026). Heavy metal, LCMS and sterility screening reports are also listed under Lab analysis. If you need a copy for your records, [contact us](/contact).
+Janoshik's purity test recorded 99.02–99.83% across three samples from this batch (analysed 05 Oct 2026). Heavy metal, LCMS and sterility screening reports are also listed under Lab analysis. If you need a copy for your records, [contact us](/contact).
 
 ### Image alt text
 
@@ -119,7 +121,7 @@ Janoshik's purity test records 99.83% for this batch (tested 05 Oct 2026). Heavy
   "brand": { "@type": "Brand", "name": "Alluvi" },
   "additionalProperty": [
     { "@type": "PropertyValue", "name": "Strength", "value": "40", "unitCode": "MGM" },
-    { "@type": "PropertyValue", "name": "Purity (Janoshik #239742)", "value": "99.83%" },
+    { "@type": "PropertyValue", "name": "Purity, Janoshik #239742 (3 samples)", "value": "99.02–99.83%" },
     { "@type": "PropertyValue", "name": "Batch", "value": "RT9264BUG" }
   ],
   "offers": {
@@ -146,7 +148,7 @@ No `mpn`/`gtin`: none exists, so none is invented. `shippingRate` is left out un
 ```yaml
 ---
 task: SEO-D05-2
-status: APPROVED
+status: CHANGES
 url: /product/retatrutide-20mg
 primary_keyword: retatrutide 20mg
 secondary_keywords: [retatrutide research peptide 20mg, retatrutide 20mg pen]
@@ -163,13 +165,13 @@ notes_for_owner: "This kit has three Janoshik reports (purity, heavy metals, ste
 
 ### Short description (above the fold)
 
-Retatrutide 20mg is our lower-strength Retatrutide, in a sealed pre-filled research pen for lab R&D. Janoshik Analytical measured batch AR1721TRT at 99.84% purity, and its certificate is linked below. Shipped tracked across the UK in cold-chain packaging. For laboratory research use only. Not for human consumption.
+Retatrutide 20mg is our lower-strength Retatrutide, in a sealed pre-filled research pen for lab R&D. Janoshik Analytical tested two samples of batch AR1721TRT at 99.66–99.84% purity, and its certificate is linked below. Shipped tracked across the UK in cold-chain packaging. For laboratory research use only. Not for human consumption.
 
 ### Long description
 
 ## About Retatrutide 20mg
 
-Retatrutide 20mg holds half the labelled quantity of our 40mg version in the same sealed pen format. The concentration is 8.48 mg/ml across a 2.6 ml fill. It suits smaller study sets, pilot runs or method checks, where a larger unit would leave material unused. For bigger runs, the [40mg Retatrutide pen](/product/retatrutide-40mg) carries double the quantity in the same fill volume.
+Retatrutide 20mg holds half the labelled quantity of our 40mg version in the same sealed pen format. Janoshik measured 8.32–8.48 mg/ml across its 2.6 ml fill. It suits smaller study sets, pilot runs or method checks, where a larger unit would leave material unused. For bigger runs, the [40mg Retatrutide pen](/product/retatrutide-40mg) carries double the quantity in the same fill volume.
 
 The pen arrives pre-filled and closed, so the material you receive is in the format Janoshik tested.
 
@@ -179,17 +181,17 @@ The pen arrives pre-filled and closed, so the material you receive is in the for
 |---|---|
 | Compound | Retatrutide |
 | Labelled amount | 20mg |
-| Verified content (Janoshik) | 22.05 mg |
-| Concentration | 8.48 mg/ml |
+| Concentration (Janoshik, 2 samples) | 8.32–8.48 mg/ml |
 | Fill volume | 2.6 ml |
-| Purity (Janoshik) | 99.84% |
+| Calculated content (concentration × fill) | ≈ 22 mg |
+| Purity (Janoshik, 2 samples) | 99.66–99.84% |
 | Batch | AR1721TRT |
-| Date tested | 05 Oct 2026 |
+| Date analysed | 05 Oct 2026 |
 | Format | Pre-filled, sealed research pen |
 
 ## Independent testing for this batch
 
-Janoshik Analytical issued report #239743 for batch AR1721TRT. It shows 99.84% purity and 22.05 mg of Retatrutide measured against the 20mg label. Two further Janoshik reports cover this kit: heavy metal screening and a sterility test. You will find all three under Lab analysis.
+Janoshik Analytical issued report #239743 for batch AR1721TRT. It covers two samples: purity 99.84% and 99.66%, concentration 8.48 and 8.32 mg/ml. Two further Janoshik reports cover this kit: heavy metal screening and a sterility test. You will find all three under Lab analysis.
 
 Not sure what each line on a certificate means? Read [how to read a Janoshik certificate](/research/how-to-read-a-janoshik-coa). Bought from a third party? Check it on our [Spot a fake](/spot-a-fake) page.
 
@@ -224,7 +226,7 @@ A fridge at 2–8 °C, sealed and in its box. That matches the cold-chain range 
 Check that the batch number on your pen reads AR1721TRT, the same batch as Janoshik report #239743. Then look for the UV authenticity mark on the packaging. If anything does not match, contact us through [Spot a fake](/spot-a-fake).
 
 **Which test reports come with this batch?**
-Three Janoshik reports: purity (99.84%, tested 05 Oct 2026), heavy metal screening and sterility. They are listed under Lab analysis. [Contact us](/contact) if you need copies for your lab records.
+Three Janoshik reports: purity (99.66–99.84% across two samples, analysed 05 Oct 2026), heavy metal screening and sterility. They are listed under Lab analysis. [Contact us](/contact) if you need copies for your lab records.
 
 ### Image alt text
 
@@ -237,7 +239,7 @@ Three Janoshik reports: purity (99.84%, tested 05 Oct 2026), heavy metal screeni
 
 ### Product JSON-LD additions
 
-Same structure as Retatrutide 40mg, with `"sku": "retatrutide-20mg"`, Strength `20`, Purity `"99.84%"` (Janoshik #239743), Batch `"AR1721TRT"`.
+Same structure as Retatrutide 40mg, with `"sku": "retatrutide-20mg"`, Strength `20`, Purity `"99.66–99.84%"` (Janoshik #239743, 2 samples), Batch `"AR1721TRT"`.
 
 ---
 
@@ -246,7 +248,7 @@ Same structure as Retatrutide 40mg, with `"sku": "retatrutide-20mg"`, Strength `
 ```yaml
 ---
 task: SEO-D05-2
-status: APPROVED
+status: CHANGES
 url: /product/tirzepatide-40mg
 primary_keyword: tirzepatide 40mg research peptide
 secondary_keywords: [tirzepatide 40mg, tirzepatide 40mg pen, tirzepatide research grade]
@@ -263,13 +265,13 @@ notes_for_owner: "No reference to any licensed tirzepatide medicine (prompt cons
 
 ### Short description (above the fold)
 
-Tirzepatide 40mg research peptide, supplied pre-filled in a sealed research pen for laboratory R&D. Janoshik Analytical tested batch BT3426LAM at 99.82% purity, with 40.05 mg measured in the pen; the certificate is linked on this page. Cold-chain packed, tracked UK delivery. For laboratory research use only. Not for human consumption.
+Tirzepatide 40mg research peptide, supplied pre-filled in a sealed research pen for laboratory R&D. Janoshik Analytical tested two samples of batch BT3426LAM at 99.79–99.82% purity; the certificate is linked on this page. Cold-chain packed, tracked UK delivery. For laboratory research use only. Not for human consumption.
 
 ### Long description
 
 ## Tirzepatide 40mg overview
 
-Tirzepatide 40mg comes in Alluvi's sealed, pre-filled research pen: 3 ml of solution at 13.35 mg/ml, closed at filling and tested in that format. It is supplied for in vitro and laboratory R&D only, with a research information sheet in every box. Its 3 ml fill is larger than the 2.6 ml used in our Retatrutide pens, which is why the concentration is lower for the same 40mg label.
+Tirzepatide 40mg comes in Alluvi's sealed, pre-filled research pen: 3 ml of solution, measured by Janoshik at 13.22–13.35 mg/ml, closed at filling and tested in that format. It is supplied for in vitro and laboratory R&D only, with a research information sheet in every box. Its 3 ml fill is larger than the 2.6 ml used in our Retatrutide pens, which is why the concentration is lower for the same 40mg label.
 
 For comparison work, see [Retatrutide 40mg](/product/retatrutide-40mg), which also acts on the glucagon receptor.
 
@@ -279,17 +281,17 @@ For comparison work, see [Retatrutide 40mg](/product/retatrutide-40mg), which al
 |---|---|
 | Compound | Tirzepatide |
 | Labelled amount | 40mg |
-| Verified content (Janoshik) | 40.05 mg |
-| Concentration | 13.35 mg/ml |
+| Concentration (Janoshik, 2 samples) | 13.22–13.35 mg/ml |
 | Fill volume | 3 ml |
-| Purity (Janoshik) | 99.82% |
+| Calculated content (concentration × fill) | ≈ 40 mg |
+| Purity (Janoshik, 2 samples) | 99.79–99.82% |
 | Batch | BT3426LAM |
-| Date tested | 05 Oct 2026 |
+| Date analysed | 05 Oct 2026 |
 | Format | Pre-filled, sealed research pen |
 
 ## Quality and testing
 
-Batch BT3426LAM was tested by Janoshik Analytical under report #239744: 99.82% purity, with 40.05 mg measured against the 40mg label. The kit has four Janoshik reports in total: purity, heavy metal screening, LCMS screening and sterility. All four are listed under Lab analysis.
+Batch BT3426LAM was tested by Janoshik Analytical under report #239744: two samples, with purity of 99.82% and 99.79% and concentrations of 13.35 and 13.22 mg/ml. Janoshik notes that purity covers peptide peaks only. The kit has four Janoshik reports in total: purity, heavy metal screening, LCMS screening and sterility. All four are listed under Lab analysis.
 
 The batch number is printed on the pen and on the certificate, so the two can be matched. Our [Janoshik certificate guide](/research/how-to-read-a-janoshik-coa) walks through each section of a report, and [Spot a fake](/spot-a-fake) explains how to check you have a genuine Alluvi product.
 
@@ -324,7 +326,7 @@ In a lab fridge at 2–8 °C, sealed in its box. We pack and ship it in the same
 The pen should show batch BT3426LAM, which matches Janoshik report #239744 on this page. The box also carries a UV authenticity mark. If you are unsure about a product bought elsewhere, use [Spot a fake](/spot-a-fake).
 
 **What documentation comes with it?**
-Four Janoshik reports: purity (99.82%, tested 05 Oct 2026), heavy metal screening, LCMS screening and sterility testing. They are listed under Lab analysis, and you can [contact us](/contact) for copies.
+Four Janoshik reports: purity (99.79–99.82% across two samples, analysed 05 Oct 2026), heavy metal screening, LCMS screening and sterility testing. They are listed under Lab analysis, and you can [contact us](/contact) for copies.
 
 ### Image alt text
 
@@ -337,13 +339,16 @@ Four Janoshik reports: purity (99.82%, tested 05 Oct 2026), heavy metal screenin
 
 ### Product JSON-LD additions
 
-Same structure as Retatrutide 40mg, with `"sku": "tirzepatide-40mg"`, Strength `40`, Purity `"99.82%"` (Janoshik #239744), Batch `"BT3426LAM"`.
+Same structure as Retatrutide 40mg, with `"sku": "tirzepatide-40mg"`, Strength `40`, Purity `"99.79–99.82%"` (Janoshik #239744, 2 samples), Batch `"BT3426LAM"`.
 
 ---
 
 ## Self-check (RULES-SEO)
 
-- **Retatrutide 40mg**: short 49 words (40–60) · long 377 words excl. tables (350–550) · primary in first 100 words: yes · in an H2: yes · main-image alt has keyword: yes · alt lengths [89, 68, 82, 78] (≤125) · banned-term hits: 0
+- **Retatrutide 40mg**: short 49 words (40–60) · long 385 words excl. tables (350–550) · primary in first 100 words: yes · in an H2: yes · main-image alt has keyword: yes · alt lengths [89, 68, 82, 78] (≤125) · banned-term hits: 0
+- **Retatrutide 20mg**: short 50 words (40–60) · long 353 words excl. tables (350–550) · primary in first 100 words: yes · in an H2: yes · main-image alt has keyword: yes · alt lengths [77, 63, 72, 59] (≤125) · banned-term hits: 0
+- **Tirzepatide 40mg**: short 47 words (40–60) · long 378 words excl. tables (350–550) · primary in first 100 words: yes · in an H2: yes · main-image alt has keyword: yes · alt lengths [71, 68, 76, 74] (≤125) · banned-term hits: 0
+- **Retatrutide 40mg vs 20mg**: shared 5-word sequences 5% → unique text ≈ 95% (target ≥ 70%)
 
 - **Retatrutide 20mg**: short 47 words (40–60) · long 354 words excl. tables (350–550) · primary in first 100 words: yes · in an H2: yes · main-image alt has keyword: yes · alt lengths [77, 63, 72, 59] (≤125) · banned-term hits: 0
 

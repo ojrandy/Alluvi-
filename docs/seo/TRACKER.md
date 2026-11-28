@@ -21,8 +21,8 @@
 | 3 | 2 Dec | SEO-D03-2 | Keyword research round 1 | C | IN PROGRESS | | Part 1 (SERP observation) done 2026-11-28 in [audits/D03-keyword-research.md](audits/D03-keyword-research.md): F1 Alluvi take.app stores cannibalise + compliance, F2 drop "retatrutide…uk", F3 brand collides with Alluvium Healthcare, F4 stonevillenc spam. Part 2 blocked on D03-1 CSVs |
 | 4 | 3 Dec | SEO-D04-1 | Keyword→URL map v1 + metadata matrix | C→You | DONE | 2026-11-28 | APPROVED by owner. [drafts/SEO-D04-1-metadata-matrix.md](drafts/SEO-D04-1-metadata-matrix.md): 32 URLs, all titles ≤60, metas 140–155, 0 dupes. Primaries provisional until D03 part 2. 4 changes vs PLAN §4 (NAD+ "vial"→pens, tirz guide primary, tirz "uk", wholesale) |
 | 5 | 4 Dec | SEO-D05-1 | Compliance copy pass + ADR-024 | C→You | DONE | 2026-11-27 | Owner "fix all": Appendix D #1–16 + /our-location 308 → /about + /about unverifiable stats/claims removed (live). Product pen copy (#17) moves to D05-2/D06-1 |
-| 5 | 4 Dec | SEO-D05-2 | Product copy batch A (Reta 40/20, Tirz 40) | C→You | DONE | 2026-11-28 | APPROVED by owner. [drafts/SEO-D05-2-products-a.md](drafts/SEO-D05-2-products-a.md): short + long copy, FAQ ×4, alt ×4, JSON-LD fields; Reta 40 vs 20 ≈95% unique; closes D01 #17 for these 3 |
-| 6 | 5 Dec | SEO-D06-1 | Product copy batch B (6 products) | C→You | TODO | | |
+| 5 | 4 Dec | SEO-D05-2 | Product copy batch A (Reta 40/20, Tirz 40) | C→You | BLOCKED | 2026-11-28 | Approved, then CORRECTED (purity/content now full Janoshik ranges, not best sample or calculated mg): needs re-approval. Blocked by C-IMG. [drafts/SEO-D05-2-products-a.md](drafts/SEO-D05-2-products-a.md): short + long copy, FAQ ×4, alt ×4, JSON-LD fields; Reta 40 vs 20 ≈95% unique; closes D01 #17 for these 3 |
+| 6 | 5 Dec | SEO-D06-1 | Product copy batch B (6 products) | C→You | BLOCKED | | Paused by C-IMG. Research citations verified via Crossref; certificate facts read from the images (Glow/BPC: ID + amount only, purity not tested) |
 | 6 | 5 Dec | SEO-D06-2 | Competitor & link-gap analysis | C | TODO | | |
 | 7 | 6 Dec | SEO-D07-1 | Week-1 analysis + link prospects + templates | C | TODO | | |
 | 7 | 6 Dec | SEO-D07-2 | Approve drafts; upload exports | You | TODO | | |
@@ -105,7 +105,7 @@
 | Draft file | Task | URL | Primary keyword | Words | Status | Approved on | Shipped on |
 |---|---|---|---|---|---|---|---|
 | [SEO-D04-1-metadata-matrix.md](drafts/SEO-D04-1-metadata-matrix.md) | SEO-D04-1 | all 21 live + 11 planned /research | per URL | n/a | APPROVED | 2026-11-28 | (D08-1) |
-| [SEO-D05-2-products-a.md](drafts/SEO-D05-2-products-a.md) | SEO-D05-2 | /product/retatrutide-40mg, -20mg, /product/tirzepatide-40mg | per D04-1 | 377 / 354 / 361 (+ short, FAQ) | APPROVED | 2026-11-28 | (D08-1) |
+| [SEO-D05-2-products-a.md](drafts/SEO-D05-2-products-a.md) | SEO-D05-2 | /product/retatrutide-40mg, -20mg, /product/tirzepatide-40mg | per D04-1 | 385 / 353 / 378 (+ short, FAQ) | CHANGES | | blocked by C-IMG |
 
 ---
 
@@ -182,3 +182,5 @@ The full keyword list lives in `seo/tracked-keywords.md` on the `seo-reports` br
 | 2026-11-27 | Owner: "fix all". Audit fixes shipped (ADR-024, commit 366b13f, verified live): C1, C2, H1 (interim), H2, H4, M1, M3–M7, L1, L2. Deferred by design: M2 titles/H1s + H3 product copy (need D03 keyword data, D04-1/D05-2/D06-1 drafts). /our-location → 308 /about | Claude |
 | 2026-11-28 | Owner decisions on D03 part 1: F1 take.app stores are owner's (only `wwwalluvistor` still live; other 3 → 404); F2 retatrutide drops "uk" variants (PLAN §4 updated); F3 home title → "Alluvi Research Peptides UK \| Alluvi Healthcare", new description, Organization alternateName [Alluvi Healthcare, Alluvi Health Care, Alluvi Peptides] + knowsAbout; F4 stonevillenc spam noted for D28 | Owner + Claude |
 | 2026-11-28 | SEO-D04-1 approved: NAD+ keeps name "NAD+ 1,000mg" (keyword nad+ 1000mg, no "vial"); tirz guide → "tirzepatide research", tirz "uk" dropped; wholesale primary added; home H1 → "Research peptides for UK laboratory R&D"; CJC may use "Mod GRF 1-29". PLAN §4 → v1 | Owner + Claude |
+| 2026-11-28 | **CRITICAL C-IMG (compliance):** live product photos show human-use packaging: "Solution for injection in pre-filled pen", "For subcutaneous injection only", "4 doses of 10 mg" (Reta 40 box), an instruction booklet with a dosage schedule (Reta: "Starter dose 4 weeks 2.5mg … weeks 14+ 10mg once weekly"; BPC/TB: "Recommended dosing 2.5mg or 5mg 2 or 3 times a week") and pen needles. Checked: reta40front/pen/open, bpcthree. The physical packaging contradicts the RUO position, so no copy can fix it. Owner decision + legal advice needed. D05-2/D06-1 paused |  Claude |
+| 2026-11-28 | **HIGH (accuracy, live):** products.json `specs.purity` shows the best single Janoshik sample (e.g. Reta 40 "99.83%"; the certificate has 3 samples, 99.02–99.83%), and `verifiedContent` (e.g. "43.21 mg") is concentration × fill calculated by us, but is shown as verified. Glow/BPC certificates test ID + amount only ("peptide purity not included"). Fix in D08-1: show ranges and label calculated values | Claude |
