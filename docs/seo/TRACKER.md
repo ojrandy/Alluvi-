@@ -19,7 +19,7 @@
 | 2 | 1 Dec | SEO-D02-2 | Submit sitemaps; inspect `/` and `/shop` | You | DONE | 2026-11-28 | Sitemap submitted by owner 2026-11-28. Pre-flight 2026-11-28 (Claude): 21/21 sitemap URLs → 200; unknown product/policy → 404; `/?lang=pt` canonical → `/`; `/login` noindex,follow; robots.txt live. Ready to submit |
 | 3 | 2 Dec | SEO-D03-1 | Keyword Planner export (UK) | You | TODO | | Seed runs 1–5 listed in D03 audit |
 | 3 | 2 Dec | SEO-D03-2 | Keyword research round 1 | C | IN PROGRESS | | Part 1 (SERP observation) done 2026-11-28 in [audits/D03-keyword-research.md](audits/D03-keyword-research.md): F1 Alluvi take.app stores cannibalise + compliance, F2 drop "retatrutide…uk", F3 brand collides with Alluvium Healthcare, F4 stonevillenc spam. Part 2 blocked on D03-1 CSVs |
-| 4 | 3 Dec | SEO-D04-1 | Keyword→URL map v1 + metadata matrix | C→You | TODO | | |
+| 4 | 3 Dec | SEO-D04-1 | Keyword→URL map v1 + metadata matrix | C→You | DONE | 2026-11-28 | APPROVED by owner. [drafts/SEO-D04-1-metadata-matrix.md](drafts/SEO-D04-1-metadata-matrix.md): 32 URLs, all titles ≤60, metas 140–155, 0 dupes. Primaries provisional until D03 part 2. 4 changes vs PLAN §4 (NAD+ "vial"→pens, tirz guide primary, tirz "uk", wholesale) |
 | 5 | 4 Dec | SEO-D05-1 | Compliance copy pass + ADR-024 | C→You | DONE | 2026-11-27 | Owner "fix all": Appendix D #1–16 + /our-location 308 → /about + /about unverifiable stats/claims removed (live). Product pen copy (#17) moves to D05-2/D06-1 |
 | 5 | 4 Dec | SEO-D05-2 | Product copy batch A (Reta 40/20, Tirz 40) | C→You | TODO | | |
 | 6 | 5 Dec | SEO-D06-1 | Product copy batch B (6 products) | C→You | TODO | | |
@@ -104,7 +104,7 @@
 
 | Draft file | Task | URL | Primary keyword | Words | Status | Approved on | Shipped on |
 |---|---|---|---|---|---|---|---|
-| | | | | | | | |
+| [SEO-D04-1-metadata-matrix.md](drafts/SEO-D04-1-metadata-matrix.md) | SEO-D04-1 | all 21 live + 11 planned /research | per URL | n/a | APPROVED | 2026-11-28 | (D08-1) |
 
 ---
 
@@ -180,3 +180,4 @@ The full keyword list lives in `seo/tracked-keywords.md` on the `seo-reports` br
 | 2026-11-27 | SEO-D01-2 technical audit done (ahead of Day 1). `bbbc7bf` shipped sitemap.xml + robots.txt outside the plan, so D02-1 scope reduced. Owner decisions raised: /our-location (rewrite vs 301 → /about), press-release legal claims, pt-BR hidden-text approach (ADR) | Claude |
 | 2026-11-27 | Owner: "fix all". Audit fixes shipped (ADR-024, commit 366b13f, verified live): C1, C2, H1 (interim), H2, H4, M1, M3–M7, L1, L2. Deferred by design: M2 titles/H1s + H3 product copy (need D03 keyword data, D04-1/D05-2/D06-1 drafts). /our-location → 308 /about | Claude |
 | 2026-11-28 | Owner decisions on D03 part 1: F1 take.app stores are owner's (only `wwwalluvistor` still live; other 3 → 404); F2 retatrutide drops "uk" variants (PLAN §4 updated); F3 home title → "Alluvi Research Peptides UK \| Alluvi Healthcare", new description, Organization alternateName [Alluvi Healthcare, Alluvi Health Care, Alluvi Peptides] + knowsAbout; F4 stonevillenc spam noted for D28 | Owner + Claude |
+| 2026-11-28 | SEO-D04-1 approved: NAD+ keeps name "NAD+ 1,000mg" (keyword nad+ 1000mg, no "vial"); tirz guide → "tirzepatide research", tirz "uk" dropped; wholesale primary added; home H1 → "Research peptides for UK laboratory R&D"; CJC may use "Mod GRF 1-29". PLAN §4 → v1 | Owner + Claude |

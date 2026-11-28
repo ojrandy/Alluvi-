@@ -81,7 +81,7 @@ searches, and starts the link profile at a natural pace.
 2. The owner edits or comments and sets `Status: APPROVED`.
 3. A ship task publishes only `APPROVED` drafts and records them in TRACKER §3.
 
-## 4. Keyword → URL map (v0, validated with Keyword Planner on Day 3)
+## 4. Keyword → URL map (v1, owner-approved 2026-11-28 via SEO-D04-1; re-check against Keyword Planner volumes in D03 part 2)
 
 One **primary** keyword per URL. Secondary keywords support it. No two URLs share a primary keyword.
 
@@ -91,20 +91,21 @@ One **primary** keyword per URL. Secondary keywords support it. No two URLs shar
 | `/shop` | research peptides uk | buy research peptides uk, lab peptides uk, peptide supplier uk |
 | `/product/retatrutide-40mg` | retatrutide 40mg | retatrutide research peptide 40mg, retatrutide 40mg pen (no "uk" variants: pharmacy-owned YMYL SERP, D03 F2) |
 | `/product/retatrutide-20mg` | retatrutide 20mg | retatrutide research peptide 20mg, retatrutide 20mg pen (no "uk" variants, D03 F2) |
-| `/product/tirzepatide-40mg` | tirzepatide 40mg research peptide | tirzepatide 40mg uk, tirzepatide research grade |
+| `/product/tirzepatide-40mg` | tirzepatide 40mg research peptide | tirzepatide 40mg, tirzepatide 40mg pen, tirzepatide research grade (no "uk": Mounjaro pharmacy SERPs, D04-1) |
 | `/product/bpc-157-tb-500-40mg` | bpc-157 tb-500 blend 40mg | bpc 157 tb 500 uk, bpc-157 tb-500 research peptide |
-| `/product/glow-70mg` | glow peptide 70mg | glow peptide blend uk, ghk-cu bpc-157 tb-500 blend* |
+| `/product/glow-70mg` | glow peptide 70mg | glow 70mg, ghk-cu bpc-157 tb-500 blend, glow peptide pen ("glow peptide blend" belongs to the guide) |
 | `/product/mots-c-40mg` | mots-c 40mg | mots-c uk, mots-c research peptide |
-| `/product/cjc-1295-10mg` | cjc-1295 no dac 10mg | cjc 1295 no dac uk, mod grf 1-29 10mg* |
+| `/product/cjc-1295-10mg` | cjc-1295 no dac 10mg | cjc 1295 no dac, cjc-1295 without dac, mod grf 1-29 10mg (owner-approved synonym) |
 | `/product/tesamorelin-20mg` | tesamorelin 20mg | tesamorelin uk research peptide |
-| `/product/nad-plus-1000mg` | nad+ 1000mg vial | nad+ research uk, nad+ 1000mg |
+| `/product/nad-plus-1000mg` | nad+ 1000mg | nad+ research pen, nad+ 1000mg research, nad+ research uk (no "vial": product is 2 × 500mg pens) |
+| `/wholesale` | wholesale research peptides uk | bulk research peptides uk, research peptide wholesale supplier |
 | `/about` | about alluvi | alluvi healthcare company, uk peptide laboratory supplier |
 | `/spot-a-fake` | fake alluvi peptides | is alluvi legit, alluvi verify, alluvi authentic |
 | `/research` | peptide research guides | research peptide library uk |
 | `/research/how-to-read-a-janoshik-coa` | how to read a janoshik certificate | janoshik test results explained, peptide coa explained |
 | `/research/peptide-storage-lab-handling` | how to store research peptides | lyophilised peptide storage, peptide stability temperature |
 | `/research/retatrutide` | retatrutide research | retatrutide mechanism, triple agonist gip glp-1 glucagon |
-| `/research/tirzepatide` | tirzepatide research peptide | tirzepatide mechanism dual agonist |
+| `/research/tirzepatide` | tirzepatide research | tirzepatide mechanism, gip glp-1 dual agonist research |
 | `/research/bpc-157-tb-500` | bpc-157 tb-500 research | bpc-157 studies, thymosin beta-4 research |
 | `/research/glow-peptide-blend` | glow peptide blend | ghk-cu research, glow blend composition |
 | `/research/mots-c` | mots-c research | mitochondrial-derived peptide research |
