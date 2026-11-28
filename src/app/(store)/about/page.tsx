@@ -20,13 +20,13 @@ export const metadata: Metadata = {
 };
 
 // Copy below is from the live /about page (content-recovery/raw/pages/about.json), except claims that
-// could not be evidenced (ADR-024): purity is from published Janoshik reports (content/products.json,
-// 99.82–99.84%), the certificate count from src/lib/certificates.ts; member count and in-house API /
+// could not be evidenced (ADR-024): purity is the lowest sample across our Janoshik purity tests (src/lib/certificates.ts,
+// 99.02%; corrected 2026-11-28 from "99.8%+", which was the best sample), the certificate count from src/lib/certificates.ts; member count and in-house API /
 // ISO claims removed.
 const STATS = [
   { value: "48+", label: "Advanced formulations developed" },
   { value: "26.3k+", label: "R&D-tested research units" },
-  { value: "99.8%+", label: "Purity on published Janoshik reports" },
+  { value: "99%+", label: "Purity on every sample in our Janoshik purity tests" },
   { value: "5", label: "Products with independent Janoshik certificates" },
 ];
 

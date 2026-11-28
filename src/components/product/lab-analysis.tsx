@@ -19,11 +19,14 @@ export function LabAnalysis({
   certificate: Certificate | null;
 }) {
   const compounds = specs.compounds ?? [];
+  // Certificate results win over catalogue specs: they show the range across every sample.
+  const purity = certificate ? certificate.purity : specs.purity;
   const tiles = [
     { label: "Batch number", value: specs.batchNumber },
     { label: "Fill volume", value: specs.fillVolume },
-    { label: "Purity", value: specs.purity, accent: true },
+    { label: certificate && certificate.samples > 1 ? `Purity (${certificate.samples} samples)` : "Purity", value: purity, accent: true },
   ].filter((t) => !!t.value);
+  const dateTested = certificate?.analysed ?? specs.dateTested;
   const reports = specs.labReports ?? [];
 
   return (
@@ -36,9 +39,14 @@ export function LabAnalysis({
           Janoshik Third-Party Lab Analysis
         </h2>
         <p className="mt-1.5 text-sm text-muted-foreground">Independently tested and verified by Janoshik Analytical.</p>
-        {specs.dateTested && (
+        {dateTested && (
           <p className="mt-1 text-sm text-muted-foreground">
-            Date Tested: <span className="font-semibold text-brand">{specs.dateTested}</span>
+            Date Tested: <span className="font-semibold text-brand">{dateTested}</span>
+          </p>
+        )}
+        {certificate && (
+          <p className="mt-1 text-sm text-muted-foreground">
+            Tested for: <span className="font-semibold text-foreground">{certificate.tests}</span>
           </p>
         )}
       </div>
@@ -62,14 +70,14 @@ export function LabAnalysis({
               <tr>
                 <th scope="col" className="px-4 py-3 text-left font-bold">Compound</th>
                 <th scope="col" className="px-4 py-3 text-center font-bold">Concentration</th>
-                <th scope="col" className="px-4 py-3 text-right font-bold">Verified content</th>
+                <th scope="col" className="px-4 py-3 text-right font-bold">Calculated content</th>
               </tr>
             </thead>
             <tbody>
               {compounds.map((c) => (
                 <tr key={c.compound} className="border-t border-border">
                   <th scope="row" className="px-4 py-3 text-left font-semibold">{c.compound}</th>
-                  <td className="px-4 py-3 text-center tabular-nums">{c.concentration ?? "—"}</td>
+                  <td className="px-4 py-3 text-center tabular-nums">{certificate?.concentration[c.compound] ?? c.concentration ?? "—"}</td>
                   <td className="px-4 py-3 text-right font-semibold tabular-nums">{c.verifiedContent ?? "—"}</td>
                 </tr>
               ))}
@@ -159,7 +167,7 @@ function HowToRead({ specs }: { specs: ProductSpecs }) {
         <span className="text-center text-lg text-muted-foreground" aria-hidden="true">×</span>
         <Term title="Fill volume" hint="How many ml the pen holds">({specs.fillVolume})</Term>
         <span className="text-center text-lg text-muted-foreground" aria-hidden="true">=</span>
-        <Term title="Verified content" hint="The total amount in the pen" accent>
+        <Term title="Calculated content" hint="Concentration × fill volume" accent>
           {single ? `(${single.verifiedContent})` : compounds.map((c) => <span key={c.compound} className="block">{c.verifiedContent}</span>)}
         </Term>
       </div>
