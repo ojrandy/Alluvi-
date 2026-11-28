@@ -8,12 +8,14 @@ import { StabilityStages } from "@/components/home/stability-stages";
 import { TestingSteps } from "@/components/home/testing-steps";
 import { VerifyPopup } from "@/components/home/verify-popup";
 import { jetbrainsMono } from "@/lib/fonts";
+import { site } from "@/lib/site";
 import { getProductCards } from "@/server/queries/products";
 
 export const metadata: Metadata = {
-  title: { absolute: "Alluvi - Premium Research Peptides for Laboratory R&D | UK Supplier" },
-  description:
-    "Premium research peptides: BPC-157, TB-500, Retatrutide, Tirzepatide. Janoshik tested, cold chain delivery, tracked UK shipping for lab R&D.",
+  // Brand + primary keyword "alluvi research peptides uk"; "Alluvi Healthcare" disambiguates from
+  // Alluvium Healthcare (US). Owner-approved 2026-11-28 (docs/seo/audits/D03-keyword-research.md F3).
+  title: { absolute: site.seo.title },
+  description: site.seo.description,
   alternates: { canonical: "/" },
 };
 

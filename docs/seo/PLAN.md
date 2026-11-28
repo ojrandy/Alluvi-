@@ -87,10 +87,10 @@ One **primary** keyword per URL. Secondary keywords support it. No two URLs shar
 
 | URL | Primary keyword (v0) | Secondary / supporting |
 |---|---|---|
-| `/` | alluvi research peptides uk | alluvi, alluvi healthcare, uk research peptide supplier |
+| `/` | alluvi research peptides uk | **alluvi peptides** (main brand secondary), alluvi, alluvi healthcare (always paired with "research peptides"; collides with US *Alluvium Healthcare*), uk research peptide supplier |
 | `/shop` | research peptides uk | buy research peptides uk, lab peptides uk, peptide supplier uk |
-| `/product/retatrutide-40mg` | retatrutide 40mg | retatrutide 40mg uk, retatrutide research peptide 40mg |
-| `/product/retatrutide-20mg` | retatrutide 20mg | retatrutide 20mg uk, retatrutide vial 20mg |
+| `/product/retatrutide-40mg` | retatrutide 40mg | retatrutide research peptide 40mg, retatrutide 40mg pen (no "uk" variants: pharmacy-owned YMYL SERP, D03 F2) |
+| `/product/retatrutide-20mg` | retatrutide 20mg | retatrutide research peptide 20mg, retatrutide 20mg pen (no "uk" variants, D03 F2) |
 | `/product/tirzepatide-40mg` | tirzepatide 40mg research peptide | tirzepatide 40mg uk, tirzepatide research grade |
 | `/product/bpc-157-tb-500-40mg` | bpc-157 tb-500 blend 40mg | bpc 157 tb 500 uk, bpc-157 tb-500 research peptide |
 | `/product/glow-70mg` | glow peptide 70mg | glow peptide blend uk, ghk-cu bpc-157 tb-500 blend* |

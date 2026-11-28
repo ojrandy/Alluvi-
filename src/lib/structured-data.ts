@@ -17,7 +17,9 @@ export function siteIdentityJsonLd() {
         "@type": "Organization",
         "@id": ORGANIZATION_ID,
         name: site.name,
-        alternateName: "Alluvi Health Care",
+        // Brand variants people search for; "Alluvi Healthcare" separates us from Alluvium Healthcare (D03 F3).
+        alternateName: ["Alluvi Healthcare", "Alluvi Health Care", "Alluvi Peptides"],
+        knowsAbout: ["Research peptides", "Laboratory research reagents"],
         url: siteUrl,
         logo: {
           "@type": "ImageObject",
