@@ -21,7 +21,7 @@
 | 3 | 2 Dec | SEO-D03-2 | Keyword research round 1 | C | IN PROGRESS | | Part 1 (SERP observation) done 2026-11-28 in [audits/D03-keyword-research.md](audits/D03-keyword-research.md): F1 Alluvi take.app stores cannibalise + compliance, F2 drop "retatrutide…uk", F3 brand collides with Alluvium Healthcare, F4 stonevillenc spam. Part 2 blocked on D03-1 CSVs |
 | 4 | 3 Dec | SEO-D04-1 | Keyword→URL map v1 + metadata matrix | C→You | DONE | 2026-11-28 | APPROVED by owner. [drafts/SEO-D04-1-metadata-matrix.md](drafts/SEO-D04-1-metadata-matrix.md): 32 URLs, all titles ≤60, metas 140–155, 0 dupes. Primaries provisional until D03 part 2. 4 changes vs PLAN §4 (NAD+ "vial"→pens, tirz guide primary, tirz "uk", wholesale) |
 | 5 | 4 Dec | SEO-D05-1 | Compliance copy pass + ADR-024 | C→You | DONE | 2026-11-27 | Owner "fix all": Appendix D #1–16 + /our-location 308 → /about + /about unverifiable stats/claims removed (live). Product pen copy (#17) moves to D05-2/D06-1 |
-| 5 | 4 Dec | SEO-D05-2 | Product copy batch A (Reta 40/20, Tirz 40) | C→You | TODO | | |
+| 5 | 4 Dec | SEO-D05-2 | Product copy batch A (Reta 40/20, Tirz 40) | C→You | DONE | 2026-11-28 | APPROVED by owner. [drafts/SEO-D05-2-products-a.md](drafts/SEO-D05-2-products-a.md): short + long copy, FAQ ×4, alt ×4, JSON-LD fields; Reta 40 vs 20 ≈95% unique; closes D01 #17 for these 3 |
 | 6 | 5 Dec | SEO-D06-1 | Product copy batch B (6 products) | C→You | TODO | | |
 | 6 | 5 Dec | SEO-D06-2 | Competitor & link-gap analysis | C | TODO | | |
 | 7 | 6 Dec | SEO-D07-1 | Week-1 analysis + link prospects + templates | C | TODO | | |
@@ -105,6 +105,7 @@
 | Draft file | Task | URL | Primary keyword | Words | Status | Approved on | Shipped on |
 |---|---|---|---|---|---|---|---|
 | [SEO-D04-1-metadata-matrix.md](drafts/SEO-D04-1-metadata-matrix.md) | SEO-D04-1 | all 21 live + 11 planned /research | per URL | n/a | APPROVED | 2026-11-28 | (D08-1) |
+| [SEO-D05-2-products-a.md](drafts/SEO-D05-2-products-a.md) | SEO-D05-2 | /product/retatrutide-40mg, -20mg, /product/tirzepatide-40mg | per D04-1 | 377 / 354 / 361 (+ short, FAQ) | APPROVED | 2026-11-28 | (D08-1) |
 
 ---
 
